@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>500 font families for a baby brand</title>
+<meta name="claude:search" content="Preview of 500 Google Fonts for a baby and mother products website, grouped into 10 styles such as rounded, cartoon, handwriting, script, serif and Indian-language friendly. Type a brand name to preview it in every font and search fonts by name.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#fff8f3;--ink:#3b2f3a;--mute:#7d6e7a;--card:#fff;--line:#f0dfd6;--accent:#d9587a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#241c23;--ink:#f6ebef;--mute:#b9a7b2;--card:#2f252d;--line:#443641;--accent:#f08fa3}}
+:root[data-theme="dark"]{--bg:#241c23;--ink:#f6ebef;--mute:#b9a7b2;--card:#2f252d;--line:#443641;--accent:#f08fa3}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,sans-serif;line-height:1.5}
+.wrap{max-width:1180px;margin:0 auto;padding:36px 18px 60px}
+h1{font-size:clamp(28px,5vw,42px);margin:0 0 6px}
+.lead{color:var(--mute);margin:0 0 16px}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding:10px 0;z-index:5;display:flex;gap:10px;flex-wrap:wrap}
+input{flex:1 1 240px;max-width:420px;padding:12px 14px;font-size:16px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}
+input:focus{outline:2px solid var(--accent);border-color:var(--accent)}
+h2{font-size:22px;margin:38px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;overflow:hidden;min-height:92px}
+.card.h,h2.h{display:none}
+.n{font-size:12px;color:var(--mute);margin:0 0 6px}
+.s{font-size:28px;line-height:1.25;margin:0;word-break:break-word}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>500 font families for a baby brand</h1>
+<p class="lead" id="lead">All free on Google Fonts.</p>
+<div class="bar">
+<input id="t" value="Little Cuddles" aria-label="Preview text" placeholder="Type your brand name">
+<input id="q" aria-label="Search fonts" placeholder="Search font name">
+</div>
+<div id="out"></div>
+</div>
+<script>
+var G=[
+["Soft and rounded","Fredoka,Baloo 2,Quicksand,Nunito,Comfortaa,Varela Round,Grandstander,Chewy,Sniglet,Patrick Hand,M PLUS Rounded 1c,Nunito Sans,Lexend,Outfit,Poppins,Rubik,Manrope,Kumbh Sans,Readex Pro,Sen,Red Hat Display,Red Hat Text,Epilogue,Lexend Deca,Dosis,Maven Pro,Questrial,Didact Gothic,Mitr,Prompt,Kanit,Sarabun,Athiti,Niramit,Quattrocento Sans,Varta,Livvic,Heebo,Assistant,Catamaran,Overpass,Barlow,Barlow Semi Condensed,Exo 2,Signika,Ubuntu,Asap,Archivo,Public Sans,Source Sans 3"],
+["Bubbly and cartoon","Cherry Bomb One,Bubblegum Sans,Londrina Solid,Rubik Bubbles,Mochiy Pop One,Fuzzy Bubbles,Short Stack,Chelsea Market,Delius,Itim,Concert One,Lilita One,Titan One,Paytone One,Boogaloo,Chango,Modak,Galindo,Gluten,Luckiest Guy,Bangers,Sigmar One,Original Surfer,Mouse Memoirs,Atma,Fredericka the Great,Bowlby One,Lemon,Oi,Rammetto One,Londrina Outline,Londrina Shadow,Londrina Sketch,Bungee,Slackey,Spicy Rice,Knewave,Fontdiner Swanky,Carter One,Margarine,Oleo Script,Ranchers,Gorditas,Chicle,Coiny,Bubbler One,Passero One,DynaPuff,Mochiy Pop P One,Emilys Candy"],
+["Kid handwriting","Gochi Hand,Schoolbell,Mali,Indie Flower,Gaegu,Coming Soon,Pangolin,Handlee,Neucha,Playpen Sans,Patrick Hand SC,Kalam,Shadows Into Light,Gloria Hallelujah,Walter Turncoat,Shadows Into Light Two,Covered By Your Grace,Crafty Girls,Rock Salt,Permanent Marker,Caveat Brush,Delicious Handrawn,Andika,Comic Neue,Sedgwick Ave,Sedgwick Ave Display,Finger Paint,Kite One,Mynerve,Edu SA Beginner,Edu NSW ACT Foundation,Edu VIC WA NT Beginner,Edu QLD Beginner,Edu TAS Beginner,Nanum Pen Script,Nanum Brush Script,East Sea Dokdo,Yeon Sung,Just Me Again Down Here,Rancho,Dekko,Kavivanar,Sriracha,Charm,Charmonman,Srisakdi,Pattaya,Thasadith,Sour Gummy,Borel"],
+["Feminine script","Pacifico,Dancing Script,Sacramento,Lobster Two,Courgette,Satisfy,Caveat,Amatic SC,Great Vibes,Parisienne,Allura,Alex Brush,Cookie,Kaushan Script,Yellowtail,Lobster,Playball,Tangerine,Italianno,Rouge Script,Pinyon Script,Mr De Haviland,Monsieur La Doulaise,Petit Formal Script,Euphoria Script,Arizonia,Bilbo Swash Caps,Clicker Script,Condiment,Engagement,Fondamento,Meddon,Qwigley,Rochester,Seaweed Script,Sofia,Style Script,Vibur,Niconne,Norican,Mrs Saint Delafield,Herr Von Muellerhoff,Ballet,Birthstone,Birthstone Bounce,Corinthia,Explora,Fleur De Leah,Grechen Fuemen,Imperial Script"],
+["Cute and quirky, including Asian cute","Jua,Gamja Flower,Hi Melody,Cute Font,Dongle,Nerko One,Sunshiney,Poor Story,Single Day,Mansalva,Annie Use Your Telescope,Just Another Hand,Swanky and Moo Moo,Over the Rainbow,Sue Ellen Francisco,Kosugi Maru,Zen Maru Gothic,Kiwi Maru,Klee One,Yomogi,Hachi Maru Pop,Potta One,Yusei Magic,RocknRoll One,Reggae One,DotGothic16,Stick,Train One,Dela Gothic One,Do Hyeon,Black Han Sans,Sunflower,Gugi,Stylish,Song Myung,Kirang Haerang,Bagel Fat One,Moirai One,Rampart One,Chokokutai,Darumadrop One,Kaisei Decol,Zen Kurenaido,Zen Antique Soft,Zen Kaku Gothic New,Murecho,Shippori Antique,Sawarabi Gothic,M PLUS 1p"],
+["Elegant serif for premium care","DM Serif Display,Playfair Display,Cormorant Garamond,Lora,Fraunces,Cormorant,Libre Baskerville,Merriweather,Crimson Text,EB Garamond,Bodoni Moda,Gloock,Young Serif,Newsreader,Marcellus,Cormorant Infant,Cormorant Upright,Cormorant SC,Libre Caslon Text,Libre Caslon Display,Libre Bodoni,Cardo,Spectral,Vollkorn,Alegreya,Alegreya SC,Bitter,Domine,Neuton,Gilda Display,Prata,Rufina,Italiana,Cinzel,Cinzel Decorative,Forum,Philosopher,Judson,Noto Serif,PT Serif,Source Serif 4,Literata,Rosarivo,Quattrocento,Old Standard TT,Abhaya Libre,Aboreto,Belleza,Bellefair,Caudex"],
+["Clean modern sans for body text","DM Sans,Inter,Mulish,Montserrat,Raleway,Josefin Sans,Work Sans,Karla,Jost,Figtree,Plus Jakarta Sans,Urbanist,Albert Sans,Open Sans,Cabin,Roboto,Lato,Noto Sans,Inclusive Sans,Instrument Sans,Onest,Geologica,Golos Text,Wix Madefor Text,Schibsted Grotesk,Bricolage Grotesque,Space Grotesk,Hanken Grotesk,Familjen Grotesk,Gabarito,Afacad,Anek Latin,Atkinson Hyperlegible,Commissioner,Encode Sans,Fira Sans,IBM Plex Sans,Libre Franklin,Metrophobic,Nobile,Oxygen,PT Sans,Proza Libre,Rosario,Ruda,Sintony,Tenor Sans,Titillium Web,Truculenta,Yantramanav"],
+["Bold playful display","Abril Fatface,Alfa Slab One,Bevan,Chonburi,Yeseva One,Ultra,Rozha One,Righteous,Bungee Inline,Bungee Shade,Shrikhand,Sansita,Sansita Swashed,Racing Sans One,Kavoon,Henny Penny,Wendy One,Aclonica,Averia Libre,Averia Sans Libre,Averia Serif Libre,Alike,Amaranth,Arbutus,Arbutus Slab,Caprasimo,Cherry Cream Soda,Delius Swash Caps,Delius Unicase,Dynalight,Flavors,Grand Hotel,Griffy,Hanalei,Hanalei Fill,Jolly Lodger,Joti One,Kranky,Lily Script One,Love Ya Like A Sister,Macondo,Molle,Oregano,Peralta,Purple Purse,Quando,Sail,Sarina,Sevillana,Unkempt"],
+["Soft pen and brush handwriting","Architects Daughter,Cedarville Cursive,Zeyada,Nothing You Could Do,Waiting for the Sunrise,La Belle Aurore,Homemade Apple,Give You Glory,Loved by the King,Reenie Beanie,Kristi,Mr Dafoe,Bad Script,Marck Script,Merienda,Allison,Beth Ellen,Bonbon,Cherish,Dawning of a New Day,Devonshire,Dr Sugiyama,Estonia,Festive,Gwendolyn,Hurricane,Inspiration,Kolker Brush,Licorice,Love Light,Mea Culpa,Meow Script,Mrs Sheppards,My Soul,Oooh Baby,Ole,Passions Conflict,Puppies Play,Send Flowers,Shalimar,Square Peg,Sassy Frass,Splash,The Nautigal,Tapestry,Updock,Water Brush,WindSong,Whisper,Waterfall"],
+["Indian-language friendly","Baloo Bhai 2,Baloo Tamma 2,Baloo Thambi 2,Baloo Chettan 2,Baloo Paaji 2,Noto Sans Kannada,Noto Sans Devanagari,Noto Sans Tamil,Noto Serif Devanagari,Mukta,Hind,Tillana,Laila,Yatra One,Sarala,Baloo Bhaijaan 2,Baloo Bhaina 2,Baloo Da 2,Baloo Tammudu 2,Noto Sans Telugu,Noto Sans Malayalam,Noto Sans Bengali,Noto Sans Gujarati,Noto Sans Gurmukhi,Noto Serif Kannada,Noto Serif Tamil,Noto Serif Telugu,Noto Serif Bengali,Hind Madurai,Hind Siliguri,Hind Vadodara,Hind Guntur,Mukta Malar,Mukta Vaani,Mukta Mahee,Khand,Teko,Rajdhani,Amita,Arya,Biryani,Cambay,Eczar,Halant,Karma,Khula,Martel,Palanquin,Sahitya,Sumana"]
+];
+var out=document.getElementById("out"),seen={},i=0,txt="Little Cuddles";
+var io=new IntersectionObserver(function(es){es.forEach(function(e){
+ if(e.isIntersecting){var f=e.target.dataset.f,l=document.createElement("link");l.rel="stylesheet";
+ l.href="https://fonts.googleapis.com/css2?family="+f.replace(/ /g,"+")+"&display=swap";
+ document.head.appendChild(l);io.unobserve(e.target);}
+});},{rootMargin:"500px"});
+G.forEach(function(g){
+ var h=document.createElement("h2");h.textContent=g[0];out.appendChild(h);
+ var d=document.createElement("div");d.className="grid";
+ g[1].split(",").forEach(function(f){
+  if(seen[f])return;seen[f]=1;i++;
+  var c=document.createElement("div");c.className="card";c.dataset.f=f;
+  var n=document.createElement("p");n.className="n";n.textContent=i+". "+f;
+  var s=document.createElement("p");s.className="s";s.style.fontFamily="'"+f+"', cursive";s.textContent=txt;
+  c.appendChild(n);c.appendChild(s);d.appendChild(c);io.observe(c);
+ });
+ out.appendChild(d);
+});
+document.getElementById("lead").textContent=i+" free Google Fonts. Fonts load as you scroll, so give each section a moment.";
+document.getElementById("t").addEventListener("input",function(e){
+ txt=e.target.value||"Little Cuddles";
+ document.querySelectorAll(".s").forEach(function(x){x.textContent=txt});
+});
+document.getElementById("q").addEventListener("input",function(e){
+ var q=e.target.value.toLowerCase().trim();
+ document.querySelectorAll(".card").forEach(function(c){c.classList.toggle("h",q&&c.dataset.f.toLowerCase().indexOf(q)<0)});
+ document.querySelectorAll(".grid").forEach(function(g){g.previousSibling.classList.toggle("h",!!q&&!g.querySelector(".card:not(.h)"))});
+});
+</script>
+</body>
+</html>
